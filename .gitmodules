@@ -55,3 +55,9 @@
 [submodule "pack/junegunn/start/fzf.vim"]
 	path = pack/junegunn/start/fzf.vim
 	url = git@github.com:junegunn/fzf.vim.git
+[submodule "pack/editorconfig/start/editorconfig-vim"]
+	path = pack/editorconfig/start/editorconfig-vim
+	url = https://github.com/editorconfig/editorconfig-vim.git
+[submodule "pack/editorconfig/opt/editorconfig"]
+	path = pack/editorconfig/opt/editorconfig
+	url = https://github.com/editorconfig/editorconfig-vim.git
