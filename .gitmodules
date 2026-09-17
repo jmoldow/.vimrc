@@ -61,3 +61,6 @@
 [submodule "pack/editorconfig/opt/editorconfig"]
 	path = pack/editorconfig/opt/editorconfig
 	url = https://github.com/editorconfig/editorconfig-vim.git
+[submodule "pack/ages/start/tabular"]
+	path = pack/ages/start/tabular
+	url = https://github.com/godlygeek/tabular.git
