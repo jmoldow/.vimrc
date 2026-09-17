@@ -1,69 +1,69 @@
 [submodule "pack/tpope/start/sensible"]
-	path = pack/tpope/opt/sensible
+	path = dot-vim/pack/tpope/opt/sensible
 	url = https://tpope.io/vim/sensible.git
 [submodule "pack/tpope/start/vim-rsi"]
-	path = pack/tpope/start/vim-rsi
+	path = dot-vim/pack/tpope/start/vim-rsi
 	url = git@github.com:tpope/vim-rsi.git
 [submodule "pack/tpope/opt/vim-flagship"]
-	path = pack/tpope/opt/vim-flagship
+	path = dot-vim/pack/tpope/opt/vim-flagship
 	url = git@github.com:tpope/vim-flagship.git
 [submodule "pack/tpope/start/vim-fugitive"]
-	path = pack/tpope/start/vim-fugitive
+	path = dot-vim/pack/tpope/start/vim-fugitive
 	url = git@github.com:tpope/vim-fugitive.git
 [submodule "pack/tpope/start/vim-git"]
-	path = pack/tpope/start/vim-git
+	path = dot-vim/pack/tpope/start/vim-git
 	url = git@github.com:tpope/vim-git.git
 [submodule "pack/ages/start/vim-airline"]
-	path = pack/ages/opt/vim-airline
+	path = dot-vim/pack/ages/opt/vim-airline
 	url = git@github.com:vim-airline/vim-airline.git
 [submodule "pack/ages/start/ale"]
-	path = pack/ages/start/ale
+	path = dot-vim/pack/ages/start/ale
 	url = https://github.com/dense-analysis/ale.git
 [submodule "pack/ages/start/vim-gitgutter"]
-	path = pack/ages/start/vim-gitgutter
+	path = dot-vim/pack/ages/start/vim-gitgutter
 	url = https://github.com/airblade/vim-gitgutter.git
 [submodule "pack/junegunn/start/vim-peekaboo"]
-	path = pack/junegunn/start/vim-peekaboo
+	path = dot-vim/pack/junegunn/start/vim-peekaboo
 	url = git@github.com:junegunn/vim-peekaboo.git
 [submodule "pack/junegunn/start/vim-easy-align"]
-	path = pack/junegunn/start/vim-easy-align
+	path = dot-vim/pack/junegunn/start/vim-easy-align
 	url = git@github.com:junegunn/vim-easy-align.git
 [submodule "pack/junegunn/start/gv.vim"]
-	path = pack/junegunn/start/gv.vim
+	path = dot-vim/pack/junegunn/start/gv.vim
 	url = git@github.com:junegunn/gv.vim.git
 [submodule "pack/junegunn/start/rainbow_parentheses.vim"]
-	path = pack/junegunn/start/rainbow_parentheses.vim
+	path = dot-vim/pack/junegunn/start/rainbow_parentheses.vim
 	url = git@github.com:junegunn/rainbow_parentheses.vim.git
 [submodule "pack/ages/start/vim-cool"]
-	path = pack/ages/start/vim-cool
+	path = dot-vim/pack/ages/start/vim-cool
 	url = git@github.com:romainl/vim-cool.git
 [submodule "pack/ages/start/vim-indent-guides"]
-	path = pack/ages/start/vim-indent-guides
+	path = dot-vim/pack/ages/start/vim-indent-guides
 	url = git@github.com:preservim/vim-indent-guides.git
 [submodule "pack/css-color/start/css-color"]
-	path = pack/css-color/start/css-color
+	path = dot-vim/pack/css-color/start/css-color
 	url = git@github.com:ap/vim-css-color.git
 [submodule "pack/ages/start/vim-smooth-scroll"]
-	path = pack/ages/start/vim-smooth-scroll
+	path = dot-vim/pack/ages/start/vim-smooth-scroll
 	url = git@github.com:terryma/vim-smooth-scroll.git
 [submodule "pack/ages/start/vim-localvimrc"]
-	path = pack/ages/start/vim-localvimrc
+	path = dot-vim/pack/ages/start/vim-localvimrc
 	url = git@github.com:embear/vim-localvimrc.git
 [submodule "pack/localvimrc/start/vim-localvimrc"]
-	path = pack/localvimrc/start/vim-localvimrc
+	path = dot-vim/pack/localvimrc/start/vim-localvimrc
 	url = git@github.com:embear/vim-localvimrc.git
 [submodule "pack/junegunn/start/fzf.vim"]
-	path = pack/junegunn/start/fzf.vim
+	path = dot-vim/pack/junegunn/start/fzf.vim
 	url = git@github.com:junegunn/fzf.vim.git
 [submodule "pack/editorconfig/start/editorconfig-vim"]
-	path = pack/editorconfig/start/editorconfig-vim
+	path = dot-vim/pack/editorconfig/start/editorconfig-vim
 	url = https://github.com/editorconfig/editorconfig-vim.git
 [submodule "pack/editorconfig/opt/editorconfig"]
-	path = pack/editorconfig/opt/editorconfig
+	path = dot-vim/pack/editorconfig/opt/editorconfig
 	url = https://github.com/editorconfig/editorconfig-vim.git
 [submodule "pack/ages/start/tabular"]
-	path = pack/ages/start/tabular
+	path = dot-vim/pack/ages/start/tabular
 	url = https://github.com/godlygeek/tabular.git
 [submodule "pack/ages/start/vim-latex"]
-	path = pack/ages/start/vim-latex
+	path = dot-vim/pack/ages/start/vim-latex
 	url = https://github.com/vim-latex/vim-latex.git
