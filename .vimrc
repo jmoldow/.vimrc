@@ -44,9 +44,9 @@ packadd! vim-fugitive
 packadd! gitgutter
 
 let g:ale_echo_cursor = 1
-let g:ale_cursor_detail = 0
+let g:ale_cursor_detail = 1
+let g:ale_close_preview_on_insert = 1
 let g:ale_set_loclist = 1
-let g:ale_set_quickfix = 1
 let g:ale_set_highlights = 1
 let g:ale_set_signs = 1
 let g:ale_virtualtext_cursor = 1
@@ -54,7 +54,16 @@ let g:ale_set_balloons = 1
 let g:ale_close_preview_on_insert = 1
 let g:ale_lint_on_save = 1
 let g:ale_fix_on_save = 1
+let g:ale_lint_on_text_changed = 0
+let g:ale_lint_on_insert_leave = 1
+let g:ale_lint_on_enter = 1
+let g:ale_lint_on_filetype_changed = 1
 let g:ale_sign_highlight_linenrs = 1
+
+" disables loclist
+" This feature should not be used in combination with tools for searching for matches and commands like |:cfdo|
+let g:ale_set_quickfix = 0
+
 let g:ale_enabled = 0
 let g:ale_enabled = 1
 packadd! ale
@@ -65,6 +74,7 @@ let g:ale_linters = {
 \   'go': ['gofmt', 'golint', 'gopls', 'govet', 'gobuild'],
 \   'json': ['jsonlint', 'spectral', 'vscodejson', 'jq', 'eslint'],
 \   'python': ['flake8', 'mypy', 'pylint', 'pyright', 'ruff'],
+\   'scala': ['scalac'],
 \}
 
 let g:ale_fixers = {
@@ -74,9 +84,12 @@ let g:ale_fixers = {
 \   'proto': ['buf-format', 'protolint'],
 \   'markdown': ['dprint', 'prettier', 'remark-lint', 'textlint'],
 \   'python': ['add_blank_lines_for_python_control_statements', 'autopep8', 'ruff', 'isort', 'black'],
+\   'scala': ['scalafmt'],
 \}
 
 let g:ale_yaml_yamllint_options = '-d "{extends: default, rules: {document-start: disable}}"'
+let g:ale_scala_scalafmt_executable = 'scala'
+let g:ale_scala_scalafmt_options = 'fmt'
 
 packadd! vim-flagship
 set laststatus=2
@@ -156,6 +169,9 @@ if has("autocmd")
 
   " Python: 4-space indent
   autocmd FileType python setlocal tabstop=4 shiftwidth=4 softtabstop=4 expandtab
+
+  " Scala: 2-space indent
+  autocmd FileType scala setlocal tabstop=2 shiftwidth=2 softtabstop=2 expandtab
 endif
 
 " The following are commented out as they cause vim to behave a lot
