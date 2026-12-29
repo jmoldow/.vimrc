@@ -1,6 +1,6 @@
 [submodule "pack/tpope/start/sensible"]
 	path = dot-vim/pack/tpope/opt/sensible
-	url = https://tpope.io/vim/sensible.git
+	url = https://github.com/tpope/vim-sensible
 [submodule "pack/tpope/start/vim-rsi"]
 	path = dot-vim/pack/tpope/start/vim-rsi
 	url = git@github.com:tpope/vim-rsi.git
