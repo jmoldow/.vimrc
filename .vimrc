@@ -74,7 +74,7 @@ let g:ale_linters = {
 \   'go': ['gofmt', 'golint', 'gopls', 'govet', 'gobuild'],
 \   'json': ['jsonlint', 'spectral', 'vscodejson', 'jq', 'eslint'],
 \   'python': ['flake8', 'mypy', 'pylint', 'pyright', 'ruff'],
-\   'scala': ['scalac'],
+\   'scala': ['scalac', 'metals'],
 \}
 
 let g:ale_fixers = {
